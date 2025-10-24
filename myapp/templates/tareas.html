@@ -1,0 +1,17 @@
+<!--tareas html-->
+<h1>Mis Tareas</h1>
+<ul>
+    {% for tarea in tareas%}
+    <li class="{% if tarea.completada %}completada{% endif %}">
+        {{ tarea.titulo|title }}
+    {% if not tarea.completada %}
+    <span class="pendiente">(Pendiente)</span>
+    {% else %}
+    <span class="hecha">bien</span>
+    {% endif %}
+    </li>
+    {% empty %}
+    <li>No hay tareas creadas</li>
+    {% endfor %}
+</ul>
+<p>Total: {{tareas|length}} tareas</p>

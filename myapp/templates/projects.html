@@ -1,0 +1,12 @@
+{% extends 'layouts/base.html' %}
+
+{% block content %}
+
+{% for project in projects %}
+
+<article>
+    <h1>{{project.name}}</h1>
+</article>
+
+{% endfor %}
+{% endblock %}

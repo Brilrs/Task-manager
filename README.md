@@ -1,4 +1,4 @@
-#  Task Manager Project (Django)
+# 🗂️ Task Manager Project (Django)
 
 A simple **Task Management System** built with **Django**.  
 It allows users to create, list, and manage projects and tasks — mark them as completed or pending, and organize them by project.
@@ -6,59 +6,46 @@ It allows users to create, list, and manage projects and tasks — mark them as 
 ---
 
 ## 🚀 Technologies Used
-
-- Python 3.13  
+- Python 3.13
 - Django 5.2.7
-- SQLite3 (default database)  
+- SQLite3 (default database)
 - HTML & Django Templates
 
 ---
 
 ## ⚙️ How to Run This Project
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/TaskManagerProject.git
-   cd TaskManagerProject
-   
-Create a virtual environment:
-bash
-Copiar código
-python -m venv venv
-Activate the virtual environment:
+Follow these steps to run the project locally:
 
-On Windows:
-bash
-Copiar código
-venv\Scripts\activate
+1️⃣ Clone the repository  
+git clone https://github.com/YOUR-USERNAME/TaskManagerProject.git  
+cd TaskManagerProject  
 
-On Linux/Mac:
-bash
-Copiar código
-source venv/bin/activate
+2️⃣ Create a virtual environment  
+python -m venv venv  
 
-Install Django:
-bash
-Copiar código
-pip install django
+3️⃣ Activate the virtual environment  
+On Windows: venv\Scripts\activate  
+On Linux/Mac: source venv/bin/activate  
 
-Run database migrations:
-bash
-Copiar código
-python manage.py migrate
+4️⃣ Install dependencies  
+pip install django  
 
-Start the development server:
-bash
-Copiar código
-python manage.py runserver
+5️⃣ Run database migrations  
+python manage.py migrate  
 
-Open your browser and visit:
-cpp
-Copiar código
+6️⃣ Start the development server  
+python manage.py runserver  
+
+7️⃣ Open your browser and visit  
 http://127.0.0.1:8000/
 
-🧩 Main Features
-✅ View all projects and related tasks
-✅ Mark tasks as completed or pending
-✅ View task details and project associations
-✅ Organized Django app structure (models, views, templates)
+---
+
+## 🧩 Main Features
+- View all projects and related tasks  
+- Mark tasks as completed or pending  
+- View task details and project associations  
+- Organized Django app structure (models, views, templates)
+
+---
